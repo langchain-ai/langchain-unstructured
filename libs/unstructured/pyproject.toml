@@ -38,7 +38,7 @@ fonttools = ">=4.60.2"
 # CVE-2025-68480: marshmallow >= 3.0.0rc1, < 3.26.2 has DoS in Schema.load(many).
 # Remove once upstream deps require >= 3.26.2.
 marshmallow = ">=3.26.2"
-filelock = "==3.20.3"
+filelock = "==4.2.1"
 # CVE-2026-25528: langsmith >= 0.4.10, < 0.6.3 is vulnerable to SSRF via tracing header injection.
 # Remove once upstream deps require >= 0.6.3.
 langsmith = ">=0.6.3"

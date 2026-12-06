@@ -1002,14 +1002,14 @@ markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "
 
 [[package]]
 name = "filelock"
-version = "4.2.1"
+version = "4.3.0"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "typing"]
 files = [
-    {file = "filelock-4.2.1-py3-none-any.whl", hash = "sha256:7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44"},
-    {file = "filelock-4.2.1.tar.gz", hash = "sha256:c4c937ccac2a813cee448e662a56366cfb374c0f8702e75f295c412cc1c5d5a3"},
+    {file = "filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"},
+    {file = "filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1"},
 ]
 markers = {typing = "python_version < \"3.13\""}
 
@@ -6637,4 +6637,4 @@ local = ["torch", "unstructured"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11.0,<4.0.0"
-content-hash = "f4e1badbcdc3edd2bafaf4951c9940bc556e9833b37b22b2c92f57705fc47320"
+content-hash = "dd1c887aca1e7d28a558323df6c2e5043e690a7086ab4f104bce565b543508da"

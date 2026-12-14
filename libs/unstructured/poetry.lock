@@ -5147,14 +5147,14 @@ files = [
 
 [[package]]
 name = "soupsieve"
-version = "2.9"
+version = "4.1.5"
 description = "A modern CSS selector implementation for Beautiful Soup."
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11.5"
 groups = ["main", "typing"]
 files = [
-    {file = "soupsieve-2.9-py3-none-any.whl", hash = "sha256:a2b2c76d67df2382d245409fd71e321a571717e58463efa32ace87dcadac2c12"},
-    {file = "soupsieve-2.9.tar.gz", hash = "sha256:acee8417325c5653e1377dc31eccad59eb82cbc65942afe6174c53b3aaad63fc"},
+    {file = "soupsieve-4.1.5-py3-none-any.whl", hash = "sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e"},
+    {file = "soupsieve-4.1.5.tar.gz", hash = "sha256:ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646"},
 ]
 markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
@@ -6636,5 +6636,5 @@ local = ["torch", "unstructured"]
 
 [metadata]
 lock-version = "2.1"
-python-versions = ">=3.11.0,<4.0.0"
-content-hash = "dd1c887aca1e7d28a558323df6c2e5043e690a7086ab4f104bce565b543508da"
+python-versions = ">=3.11.5,<4.0.0"
+content-hash = "9f6578a8643be5098b5ddcb9bfa5b85928a14ff853bbd6fdf9c5e13340d38234"

@@ -187,9 +187,7 @@ def test_loader_partitions_multiple_via_api() -> None:
 
     docs = loader.load()
 
-    assert len(docs) > 1
-    assert docs[0].metadata.get("filename") == "layout-parser-paper.pdf"
-    assert docs[-1].metadata.get("filename") == "fake-email-attachment.eml"
+    assert {doc.metadata.get("source") for doc in docs} == set(file_paths)
 
 
 def test_loader_partition_via_api_ignores_invalid_arg() -> None:

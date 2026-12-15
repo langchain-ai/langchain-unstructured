@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "langchain-unstructured"
-version = "1.0.1"
+version = "1.1.0"
 description = "An integration package connecting Unstructured and LangChain"
 authors = []
 readme = "README.md"

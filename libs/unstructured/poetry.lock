@@ -58,7 +58,7 @@ files = [
     {file = "annotated_doc-0.0.4-py3-none-any.whl", hash = "sha256:571ac1dc6991c450b25a9c2d84a3705e2ae7a53467b5d111c24fa8baabbed320"},
     {file = "annotated_doc-0.0.4.tar.gz", hash = "sha256:fbcda96e87e9c92ad167c2e53839e57503ecfda18804ea28102353485033faa4"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [[package]]
 name = "annotated-types"
@@ -602,7 +602,7 @@ files = [
     {file = "colorama-0.4.6-py2.py3-none-any.whl", hash = "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"},
     {file = "colorama-0.4.6.tar.gz", hash = "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44"},
 ]
-markers = {main = "python_version < \"3.13\" and extra == \"local\" and sys_platform == \"win32\" or platform_system == \"Windows\"", test = "sys_platform == \"win32\"", typing = "(sys_platform == \"win32\" or platform_system == \"Windows\") and python_version < \"3.13\""}
+markers = {main = "(sys_platform == \"win32\" or platform_system == \"Windows\") and extra == \"local\" and python_version < \"3.13\"", test = "sys_platform == \"win32\"", typing = "(sys_platform == \"win32\" or platform_system == \"Windows\") and python_version < \"3.13\""}
 
 [[package]]
 name = "confection"
@@ -1387,7 +1387,7 @@ files = [
     {file = "hf_xet-1.8.2-cp38-abi3-win_arm64.whl", hash = "sha256:f0fda47ce4f11d968dfa6a89656fd46ca49309177578964136b32df517673219"},
     {file = "hf_xet-1.8.2.tar.gz", hash = "sha256:bc5440eace7757dd6353bc93e55f8b22e3c3903f26373440fb70032758f0887f"},
 ]
-markers = {main = "platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\"", typing = "(platform_system != \"Windows\" or python_version == \"3.12\") and (platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\") and python_version < \"3.13\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and (platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\") and python_version < \"3.13\"", typing = "(platform_system != \"Windows\" or python_version == \"3.12\") and (platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\") and python_version < \"3.13\""}
 
 [package.extras]
 tests = ["pytest"]
@@ -1537,7 +1537,7 @@ files = [
     {file = "huggingface_hub-2.8.0-py3-none-any.whl", hash = "sha256:e70940e7dda7b2c49d5bfe521d380501322ba9b96c33745318ffd902793c5ad6"},
     {file = "huggingface_hub-2.8.0.tar.gz", hash = "sha256:4c14389247457225fa4f2eddbf59d39ec7fa5dcaec3d5d3aa641df19f443fa3e"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [package.dependencies]
 click = ">=8.4.2,<9.0.0"
@@ -1711,7 +1711,7 @@ files = [
     {file = "kernels-0.19.3-cp315-abi3.abi3t-win_arm64.whl", hash = "sha256:ac6b3435e8cbc9299f479224ce03d98c216adc5ac90a6f454d26025fe82a991b"},
     {file = "kernels-0.19.3.tar.gz", hash = "sha256:44afa1845a95e9ecd4d85dc755a8b22a5d50fe14f329467686e76d6f64a6c3b5"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [package.dependencies]
 huggingface-hub = ">=1.32.0"
@@ -2269,7 +2269,7 @@ files = [
     {file = "markdown_it_py-4.0.0-py3-none-any.whl", hash = "sha256:87327c59b172c5011896038353a81343b6754500a08cd7a4973bb48c6d578147"},
     {file = "markdown_it_py-4.0.0.tar.gz", hash = "sha256:cb0a2b4aa34f932c007117b194e945bd74e0ec24133ceb5bac59009cda1cb9f3"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [package.dependencies]
 mdurl = ">=0.1,<1.0"
@@ -2446,7 +2446,7 @@ files = [
     {file = "mdurl-0.1.2-py3-none-any.whl", hash = "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"},
     {file = "mdurl-0.1.2.tar.gz", hash = "sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [[package]]
 name = "ml-dtypes"
@@ -2898,7 +2898,7 @@ files = [
     {file = "numpy-2.4.6-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:2803abfebfc990042cd494d8ce2d5f82e9d847af6d35ec486923aa19dbad5e73"},
     {file = "numpy-2.4.6.tar.gz", hash = "sha256:f3a3570c4a2a16746ac2c31a7c7c7b0c186b95ce902e33db6f28094ed7387dda"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [[package]]
 name = "nvidia-cublas"
@@ -4203,26 +4203,26 @@ diagrams = ["jinja2", "railroad-diagrams"]
 
 [[package]]
 name = "pypdf"
-version = "6.21.4"
+version = "7.2.0"
 description = "A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main", "typing"]
 files = [
-    {file = "pypdf-6.21.4-py3-none-any.whl", hash = "sha256:33e4fb41ca352810eb4e9838aa0d82d6888a5f8bf682f43e99cce5faa666255c"},
-    {file = "pypdf-6.21.4.tar.gz", hash = "sha256:c8817e3f888d47a087872ded69812c1ef30cacb871d6e053e0c00bbaf0bc2163"},
+    {file = "pypdf-7.2.0-py3-none-any.whl", hash = "sha256:5edb9b033dd55cecead9303370e6854c1a3b979669bde1c46024cde0228405b1"},
+    {file = "pypdf-7.2.0.tar.gz", hash = "sha256:b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110"},
 ]
 markers = {typing = "python_version < \"3.13\""}
 
 [package.extras]
 brotli = ["brotli (>=1.2.0)"]
-crypto = ["cryptography (>3.0)"]
-cryptodome = ["PyCryptodome"]
+crypto = ["cryptography (>=43)"]
+cryptodome = ["pycryptodome"]
 dev = ["flit", "pip-tools", "pre-commit", "pytest-cov", "pytest-socket", "pytest-timeout", "pytest-xdist", "wheel"]
-docs = ["myst_parser", "sphinx", "sphinx_rtd_theme"]
+docs = ["myst-parser", "sphinx", "sphinx-rtd-theme"]
 fonts = ["fonttools"]
-full = ["Pillow (>=8.0.0)", "arabic-reshaper", "brotli (>=1.2.0)", "cryptography (>3.0)", "fonttools", "python-bidi"]
-image = ["Pillow (>=8.0.0)"]
+full = ["arabic-reshaper", "brotli (>=1.2.0)", "cryptography (>=43)", "fonttools", "pillow (>=8.0.0)", "python-bidi"]
+image = ["pillow (>=8.0.0)"]
 rtl-text = ["arabic-reshaper", "python-bidi"]
 
 [[package]]
@@ -4730,7 +4730,7 @@ files = [
     {file = "regex-2026.7.10-cp314-cp314t-win_arm64.whl", hash = "sha256:749b92640e1970e881fdf22a411d74bf9d049b154f4ef7232eeb9a90dd8be7f3"},
     {file = "regex-2026.7.10.tar.gz", hash = "sha256:1050fedf0a8a92e843971120c2f57c3a99bea86c0dfa1d63a9fac053fe54b135"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [[package]]
 name = "requests"
@@ -4780,7 +4780,7 @@ files = [
     {file = "rich-14.3.3-py3-none-any.whl", hash = "sha256:793431c1f8619afa7d3b52b2cdec859562b950ea0d4b6b505397612db8d5362d"},
     {file = "rich-14.3.3.tar.gz", hash = "sha256:b8daa0b9e4eef54dd8cf7c86c03713f53241884e814f4e2f5fb342fe520f639b"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [package.dependencies]
 markdown-it-py = ">=2.2.0"
@@ -4859,7 +4859,7 @@ files = [
     {file = "safetensors-0.8.0-cp310-abi3-win_arm64.whl", hash = "sha256:f7838e5135a406ad3e02efdcb8cf2e5397d368b0154537c4fec682dbc544d452"},
     {file = "safetensors-0.8.0.tar.gz", hash = "sha256:fabaf3e0f18a6618d9b36560682562157f77c2b71fcffc7b432be2baed9d753d"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [package.extras]
 all = ["safetensors[convert]", "safetensors[jax]", "safetensors[numpy]", "safetensors[paddlepaddle]", "safetensors[quality]", "safetensors[testing]", "safetensors[torch]"]
@@ -5069,7 +5069,7 @@ files = [
     {file = "shellingham-1.5.4-py2.py3-none-any.whl", hash = "sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686"},
     {file = "shellingham-1.5.4.tar.gz", hash = "sha256:8dbca0739d487e5bd35ab3ca4b36e11c4078f3a234bfce294b0a0291363404de"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [[package]]
 name = "six"
@@ -5595,7 +5595,7 @@ files = [
     {file = "tokenizers-0.23.3-cp314-cp314t-win_amd64.whl", hash = "sha256:1554a6eed34d9d6a78d23360f4e06df8dffab1ae08c7e8488e0b3e3b36cc266f"},
     {file = "tokenizers-0.23.3.tar.gz", hash = "sha256:cded33237c77caeef62944d32aa9a7ef42bdce2b3497e18d137e072a8c4be438"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [package.dependencies]
 huggingface-hub = ">=0.16.4,<3.0"
@@ -5616,7 +5616,7 @@ files = [
     {file = "tomlkit-0.15.3-py3-none-any.whl", hash = "sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1"},
     {file = "tomlkit-0.15.3.tar.gz", hash = "sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [[package]]
 name = "torch"
@@ -5729,7 +5729,7 @@ files = [
     {file = "tqdm-4.70.0-py3-none-any.whl", hash = "sha256:7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953"},
     {file = "tqdm-4.70.0.tar.gz", hash = "sha256:55b0b0dbd97462d06ebee91e4dac24ed4d4702be82b24f07e6c1d27e08cea220"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [package.dependencies]
 colorama = {version = "*", markers = "platform_system == \"Windows\""}
@@ -5751,7 +5751,7 @@ files = [
     {file = "transformers-5.25.0-py3-none-any.whl", hash = "sha256:8ca7a96cc329e5a053c9e770711e73d7bd9d77240ff62049fca6d253965cda52"},
     {file = "transformers-5.25.0.tar.gz", hash = "sha256:9120226c6bf170d69abc3029036799bb5d48e552f7127646a529a5c9309812e2"},
 ]
-markers = {typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
+markers = {main = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\" and platform_system != \"Windows\" or python_version == \"3.12\""}
 
 [package.dependencies]
 huggingface-hub = ">=2.4.0,<3.0"
@@ -5843,7 +5843,7 @@ files = [
     {file = "typer-0.23.1-py3-none-any.whl", hash = "sha256:3291ad0d3c701cbf522012faccfbb29352ff16ad262db2139e6b01f15781f14e"},
     {file = "typer-0.23.1.tar.gz", hash = "sha256:2070374e4d31c83e7b61362fd859aa683576432fd5b026b060ad6b4cd3b86134"},
 ]
-markers = {typing = "python_version < \"3.13\""}
+markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
 [package.dependencies]
 annotated-doc = ">=0.0.2"
@@ -5893,14 +5893,14 @@ markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "
 
 [[package]]
 name = "unstructured"
-version = "0.27.37"
+version = "0.27.40"
 description = "A library that prepares raw documents for downstream ML tasks."
 optional = false
-python-versions = "<3.14,>=3.11"
+python-versions = "<3.15,>=3.11"
 groups = ["main", "typing"]
 files = [
-    {file = "unstructured-0.27.37-py3-none-any.whl", hash = "sha256:97945cebd168957f96d4d42976cdd62f1d204d3bd2d13afcb16e5fd6c8921393"},
-    {file = "unstructured-0.27.37.tar.gz", hash = "sha256:27c31aa319a245fdd800dd5569654f358c7823f37cbba8271933d2b534a7cde2"},
+    {file = "unstructured-0.27.40-py3-none-any.whl", hash = "sha256:f24d844ee674b3b4229f172417b260929cbd5fd93392744595386e14c9dcaa22"},
+    {file = "unstructured-0.27.40.tar.gz", hash = "sha256:9a706cbe79344e44b240390b32f93fac98dbf500ee6678a7d6d80c87ed577b43"},
 ]
 markers = {main = "extra == \"local\" and python_version < \"3.13\"", typing = "python_version < \"3.13\""}
 
@@ -5930,7 +5930,7 @@ pi-heif = {version = ">=1.2.0,<2.0.0", optional = true, markers = "extra == \"al
 pikepdf = {version = ">=10.3.0,<11.0.0", optional = true, markers = "extra == \"all-docs\""}
 psutil = ">=7.2.2,<8.0.0"
 pypandoc-binary = {version = ">=1.16.2,<2.0.0", optional = true, markers = "(platform_system != \"Windows\" or python_version < \"3.13\") and extra == \"all-docs\""}
-pypdf = {version = ">=6.9.1,<7.0.0", optional = true, markers = "extra == \"all-docs\""}
+pypdf = {version = ">=6.21.4,<8.0.0", optional = true, markers = "extra == \"all-docs\""}
 python-docx = {version = ">=1.2.0,<2.0.0", optional = true, markers = "extra == \"all-docs\""}
 python-iso639 = ">=2026.1.31,<2027.0.0"
 python-magic = ">=0.4.27,<1.0.0"
@@ -5943,13 +5943,13 @@ spacy = ">=3.7.0,<4.0.0"
 tqdm = ">=4.67.3,<5.0.0"
 typing-extensions = ">=4.15.0,<5.0.0"
 unstructured-client = ">=0.25.9,<1.0.0"
-unstructured-inference = {version = ">=1.6.12,<2.0.0", optional = true, markers = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"all-docs\""}
+unstructured-inference = {version = ">=1.6.12,<2.0.0", optional = true, markers = "(platform_system != \"Windows\" or python_version == \"3.12\") and extra == \"all-docs\" and python_version < \"3.14\""}
 unstructured-pytesseract = {version = ">=0.3.15,<1.0.0", optional = true, markers = "extra == \"all-docs\""}
 wrapt = ">=2.1.1,<3.0.0"
 xlrd = {version = ">=2.0.1,<3.0.0", optional = true, markers = "extra == \"all-docs\""}
 
 [package.extras]
-all-docs = ["google-cloud-vision (>=3.12.1,<4.0.0)", "markdown (>=3.10.1,<4.0.0)", "msoffcrypto-tool (>=6.0.0,<7.0.0)", "openai-whisper (>=20231117,<20270000)", "openpyxl (>=3.1.5,<4.0.0)", "pandas (>=2.0.0,<3.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\" or python_version < \"3.13\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "pypdf (>=6.9.1,<7.0.0)", "python-docx (>=1.2.0,<2.0.0)", "python-pptx (>=1.0.2,<2.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\" or python_version == \"3.12\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)", "xlrd (>=2.0.1,<3.0.0)"]
+all-docs = ["google-cloud-vision (>=3.12.1,<4.0.0)", "markdown (>=3.10.1,<4.0.0)", "msoffcrypto-tool (>=6.0.0,<7.0.0)", "openai-whisper (>=20231117,<20270000)", "openpyxl (>=3.1.5,<4.0.0)", "pandas (>=2.0.0,<3.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\" or python_version < \"3.13\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "pypdf (>=6.21.4,<8.0.0)", "python-docx (>=1.2.0,<2.0.0)", "python-pptx (>=1.0.2,<2.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\" and python_version < \"3.14\" or python_version == \"3.12\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-inference (>=1.6.19,<2.0.0) ; platform_system != \"Windows\" and python_version >= \"3.14\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)", "xlrd (>=2.0.1,<3.0.0)"]
 audio = ["openai-whisper (>=20231117,<20270000)"]
 chunking-tokens = ["tiktoken (>=0.12.0,<1.0.0)"]
 csv = ["pandas (>=2.0.0,<3.0.0)"]
@@ -5957,14 +5957,14 @@ doc = ["python-docx (>=1.2.0,<2.0.0)"]
 docx = ["python-docx (>=1.2.0,<2.0.0)"]
 epub = ["pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\""]
 huggingface = ["sentencepiece (>=0.2.0,<1.0.0)", "torch (>=2.10.0,<3.0.0) ; platform_system != \"Windows\"", "torch (>=2.10.0,<3.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "transformers (>=5.2.0,<6.0.0)"]
-image = ["google-cloud-vision (>=3.12.1,<4.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypdf (>=6.9.1,<7.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)"]
+image = ["google-cloud-vision (>=3.12.1,<4.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypdf (>=6.21.4,<8.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\" and python_version < \"3.14\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-inference (>=1.6.19,<2.0.0) ; platform_system != \"Windows\" and python_version >= \"3.14\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)"]
 ingest = ["unstructured-ingest[airtable,astradb,azure,azure-ai-search,bedrock,biomed,box,chroma,confluence,couchbase,databricks-volumes,delta-table,discord,dropbox,elasticsearch,gcs,github,gitlab,google-drive,hubspot,huggingface,jira,kafka,kdbai,milvus,mongodb,notion,octoai,onedrive,openai,opensearch,outlook,pinecone,postgres,qdrant,reddit,remote,s3,salesforce,sftp,sharepoint,singlestore,slack,vectara,vertexai,voyageai,weaviate,wikipedia] (>=1.4.0,<2.0.0) ; platform_system != \"Windows\"", "unstructured-ingest[airtable,astradb,azure,azure-ai-search,bedrock,biomed,box,chroma,confluence,couchbase,databricks-volumes,delta-table,discord,dropbox,elasticsearch,gcs,github,gitlab,google-drive,hubspot,huggingface,jira,kafka,kdbai,milvus,mongodb,notion,octoai,onedrive,openai,opensearch,outlook,pinecone,postgres,qdrant,reddit,remote,s3,salesforce,sftp,sharepoint,singlestore,slack,vectara,vertexai,voyageai,weaviate,wikipedia] (>=1.4.0,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\""]
-local-inference = ["google-cloud-vision (>=3.12.1,<4.0.0)", "markdown (>=3.10.1,<4.0.0)", "msoffcrypto-tool (>=6.0.0,<7.0.0)", "openai-whisper (>=20231117,<20270000)", "openpyxl (>=3.1.5,<4.0.0)", "pandas (>=2.0.0,<3.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "pypdf (>=6.9.1,<7.0.0)", "python-docx (>=1.2.0,<2.0.0)", "python-pptx (>=1.0.2,<2.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)", "xlrd (>=2.0.1,<3.0.0)"]
+local-inference = ["google-cloud-vision (>=3.12.1,<4.0.0)", "markdown (>=3.10.1,<4.0.0)", "msoffcrypto-tool (>=6.0.0,<7.0.0)", "openai-whisper (>=20231117,<20270000)", "openpyxl (>=3.1.5,<4.0.0)", "pandas (>=2.0.0,<3.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "pypdf (>=6.21.4,<8.0.0)", "python-docx (>=1.2.0,<2.0.0)", "python-pptx (>=1.0.2,<2.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\" and python_version < \"3.14\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-inference (>=1.6.19,<2.0.0) ; platform_system != \"Windows\" and python_version >= \"3.14\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)", "xlrd (>=2.0.1,<3.0.0)"]
 md = ["markdown (>=3.10.1,<4.0.0)"]
 odt = ["pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "python-docx (>=1.2.0,<2.0.0)"]
 org = ["pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\""]
-paddleocr = ["paddlepaddle (>=3.3.0,<4.0.0) ; platform_machine != \"aarch64\" and platform_system != \"Windows\"", "paddlepaddle (>=3.3.0,<4.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "unstructured-paddleocr (==2.10.0)"]
-pdf = ["google-cloud-vision (>=3.12.1,<4.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypdf (>=6.9.1,<7.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)"]
+paddleocr = ["paddlepaddle (>=3.3.0,<4.0.0) ; platform_machine != \"aarch64\" and platform_system != \"Windows\" and python_version < \"3.14\"", "paddlepaddle (>=3.3.0,<4.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\"", "unstructured-paddleocr (==2.10.0) ; python_version < \"3.14\""]
+pdf = ["google-cloud-vision (>=3.12.1,<4.0.0)", "pdf2image (>=1.17.0,<2.0.0)", "pdfminer-six (>=20251230,<20270000)", "pi-heif (>=1.2.0,<2.0.0)", "pikepdf (>=10.3.0,<11.0.0)", "pypdf (>=6.21.4,<8.0.0)", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system != \"Windows\" and python_version < \"3.14\"", "unstructured-inference (>=1.6.12,<2.0.0) ; platform_system == \"Windows\" and python_version == \"3.12\"", "unstructured-inference (>=1.6.19,<2.0.0) ; platform_system != \"Windows\" and python_version >= \"3.14\"", "unstructured-pytesseract (>=0.3.15,<1.0.0)"]
 ppt = ["python-pptx (>=1.0.2,<2.0.0)"]
 pptx = ["python-pptx (>=1.0.2,<2.0.0)"]
 rst = ["pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system != \"Windows\"", "pypandoc-binary (>=1.16.2,<2.0.0) ; platform_system == \"Windows\" and python_version < \"3.13\""]
